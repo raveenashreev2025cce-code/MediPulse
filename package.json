@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@pinecone-database/pinecone": "^9.2.0",
+    "multer": "^2.5.0",
+    "openai": "^7.72.0",
+    "pdf-parse": "^2.4.5"
+  }
+}
